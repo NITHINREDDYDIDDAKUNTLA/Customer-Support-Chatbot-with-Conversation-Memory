@@ -4,9 +4,9 @@ A customer support chatbot for an online store, built with Python, LangChain, Gr
 
 Unlike a normal chatbot, this bot remembers the last few messages in the conversation, so customers can ask follow-up questions naturally.
 
-**Live Demo:** Add your Streamlit link here
+**Live Demo:** https://customer-support-chatbot-with-conversation-memory.streamlit.app/
 
-**GitHub Repository:** Add your GitHub repo link here
+**GitHub Repository:** https://github.com/NITHINREDDYDIDDAKUNTLA/Customer-Support-Chatbot-with-Conversation-Memory
 
 ## What this app does
 
@@ -55,4 +55,4 @@ I kept k=2 instead of full memory to keep the prompt small, responses fast, and 
 
 1. Clone the repo
    ```bash
-   git clone <your-repo-link>
+   git clone https://github.com/NITHINREDDYDIDDAKUNTLA/Customer-Support-Chatbot-with-Conversation-Memory.git
